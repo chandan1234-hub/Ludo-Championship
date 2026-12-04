@@ -196,3 +196,163 @@ h1 span { font-size:2rem; }
     font-family:'Nunito',sans-serif; transition:all .2s;
 }
 .pa-btn:hover { transform:translateY(-2px); }
+
+/* ── Responsive layout ── */
+.game-area {
+    width: 100%;
+    justify-content: center;
+}
+.side-panel {
+    width: clamp(140px, 16vw, 165px);
+    flex-shrink: 0;
+}
+#board {
+    width: min(62vw, 72vh, 672px);
+    height: auto;
+    flex-shrink: 1;
+}
+.controls {
+    max-width: 100%;
+    justify-content: center;
+    gap: clamp(14px, 2.5vw, 28px);
+    padding: clamp(14px, 2vw, 20px) clamp(18px, 3vw, 36px);
+}
+.win-card {
+    width: min(100% - 32px, 520px);
+    padding: clamp(28px, 7vw, 50px) clamp(22px, 8vw, 66px);
+}
+
+@media (max-width: 900px) {
+    .game-area {
+        display: grid;
+        grid-template-areas:
+            "left right"
+            "board board";
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        align-items: start;
+        gap: 16px;
+    }
+    #lpanel { grid-area: left; }
+    #rpanel { grid-area: right; }
+    #board {
+        grid-area: board;
+        justify-self: center;
+        width: min(86vw, 68vh, 672px);
+    }
+    .side-panel {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 9px;
+    }
+    .controls {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 560px) {
+    body {
+        padding: 16px 12px 24px;
+        gap: 14px;
+    }
+    h1 {
+        font-size: clamp(1.45rem, 7vw, 2rem);
+        gap: 6px;
+        text-align: center;
+    }
+    h1 span { font-size: 1.4em; }
+    .game-area {
+        grid-template-areas:
+            "board board"
+            "left right";
+        gap: 12px 8px;
+    }
+    #board {
+        width: min(92vw, 68vh, 672px);
+    }
+    .side-panel {
+        grid-template-columns: 1fr;
+        gap: 7px;
+    }
+    .pcard {
+        gap: 6px;
+        padding: 7px 8px;
+    }
+    .pdot {
+        width: 18px;
+        height: 18px;
+    }
+    .pname { font-size: .7rem; }
+    .ptokens { font-size: .58rem; }
+    .pscore { font-size: .9rem; }
+    .controls {
+        width: 100%;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 12px 8px;
+        padding: 14px;
+        border-radius: 18px;
+    }
+    .turn-blk {
+        min-width: 0;
+        text-align: left;
+    }
+    .turn-name { font-size: 1.05rem; }
+    .hint-blk {
+        min-width: 0;
+        text-align: right;
+        font-size: .66rem;
+    }
+    .dice-area {
+        grid-column: 1 / -1;
+        justify-content: center;
+        gap: 12px;
+    }
+    .dice {
+        width: 56px;
+        height: 56px;
+        border-radius: 15px;
+        font-size: 2.3rem;
+    }
+    .roll-btn {
+        min-width: 0;
+        padding: 12px 20px;
+    }
+    .win-title { font-size: 1.8rem; }
+    .win-trophy { font-size: 4.5rem; }
+}
+
+@media (max-height: 650px) {
+    body {
+        padding-top: 10px;
+        padding-bottom: 12px;
+        gap: 10px;
+    }
+    h1 { font-size: clamp(1.35rem, 4vh, 2rem); }
+    .game-area { gap: 8px; }
+    #board { width: min(62vw, 58vh, 672px); }
+    .pcard { padding-top: 6px; padding-bottom: 6px; }
+    .controls {
+        gap: 12px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+    .dice {
+        width: 56px;
+        height: 56px;
+    }
+}
+
+@media (min-width: 561px) and (max-width: 900px) and (max-height: 650px) {
+    .game-area {
+        display: flex;
+        align-items: center;
+    }
+    .side-panel {
+        width: clamp(120px, 18vw, 150px);
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+    }
+    #board { width: min(42vw, 58vh, 672px); }
+}
