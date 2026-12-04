@@ -3,9 +3,11 @@
 <img width="1424" height="923" alt="Ludo Championship" src="https://github.com/user-attachments/assets/b131c42a-f859-4884-86e1-8b62215f2117" />
 
 
-A polished, browser-based Ludo game built with HTML, CSS, and JavaScript. This project recreates the classic board game in a modern, colorful interface with animated dice, token movement, captures, and a celebratory win screen.
+A polished, browser-based Ludo game built with HTML, CSS, and JavaScript. This project recreates the classic board game in a modern, colorful interface with animated dice, token movement, captures, and more.
 
-![Ludo Championship](https://img.shields.io/badge/Status-Playable-brightgreen) ![HTML](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+[🎮 Play the live game](https://ludo-championship-theta.vercel.app/) — try it out for fun or review.
+
+![Ludo Championship](https://img.shields.io/badge/Status-Playable-brightgreen) ![HTML](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-Vanilla-yellow)
 
 ## ✨ Features
 
